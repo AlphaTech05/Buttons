@@ -1,0 +1,1347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ALPHA_NS  BUTTON FRAME</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style id="master-styles">
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;700;900&display=swap');
+
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background: #010409;
+            color: #f8fafc;
+            scroll-behavior: smooth;
+            padding-left: 8rem;
+            padding-top: 4rem;
+        }
+        /*H1 221*/
+        #HH{
+            font-size: 0.75rem;
+            font-family: sans-serif
+            color: #ff0055;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            margin-bottom: 1.5rem;
+            font-weight: 900;
+        }
+
+        /* Framework UI */
+        .glass {
+            background: rgba(2, 6, 23, 0.95);
+            backdrop-filter: blur(25px);
+        }
+
+        .neon-border {
+            border: 1px solid rgba(0, 242, 255, 0.2);
+            transition: border-color 0.4s, box-shadow 0.4s;
+            box-shadow: inset 0 0 6px rgba(0, 242, 255, 0.15);
+        }
+
+        .flux-box:hover .neon-border,
+        .flux-box:focus-within .neon-border {
+            border-color: #00f2ff;
+            box-shadow: 0 0 16px rgba(0, 242, 255, 0.7), inset 0 0 12px rgba(0, 242, 255, 0.55);
+            outline: none;
+        }
+
+        .nav-btn {
+            width: 115px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            font-weight: 800;
+            border: 1px solid #00f2ff;
+            color: #00f2ff;
+            text-transform: uppercase;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .nav-btn:hover,
+        .nav-btn:focus {
+            background: #00f2ff;
+            color: #000;
+            box-shadow: 0 0 20px #00f2ff;
+            outline: none;
+        }
+
+        /* --- THE 30 BUTTON MASTERLIST --- */
+        .btn-base {
+            padding: 14px 28px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            font-size: 12px;
+            min-width: 200px;
+            height: 50px;
+            border-radius: 6px;
+            user-select: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            outline: none;
+            background-clip: padding-box;
+            box-sizing: border-box;
+        }
+
+        /* Row 1-10: Kinetic Energy */
+        .b1 {
+            background: #00f2ff;
+            color: #000;
+            overflow: hidden;
+        }
+
+        .b1::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.4);
+            transform: skewX(-20deg);
+            transition: 0.5s;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .b1:hover::after,
+        .b1:focus::after {
+            left: 120%;
+        }
+
+        .b2 {
+            border: 2px solid #00f2ff;
+            color: #00f2ff;
+            background: transparent;
+        }
+
+        .b2:hover,
+        .b2:focus {
+            background: #00f2ff;
+            color: #000;
+            box-shadow: 0 0 30px #00f2ff;
+            outline: none;
+        }
+
+        .b3 {
+            border-bottom: 4px solid #7000ff;
+            background: #222;
+            transition: transform 0.1s ease, border-bottom-width 0.1s ease;
+        }
+
+        .b3:active {
+            transform: translateY(4px);
+            border-bottom-width: 0;
+            outline: none;
+        }
+
+        .b4 {
+            background: #ff0055;
+            color: #fff;
+            clip-path: polygon(0 0, 90% 0, 100% 30%, 100% 100%, 10% 100%, 0 70%);
+            transition: filter 0.3s ease, transform 0.3s ease;
+        }
+
+        .b4:hover,
+        .b4:focus {
+            filter: brightness(1.2);
+            transform: scale(1.05);
+            outline: none;
+        }
+
+        .b5 {
+            border: 1px dashed #555;
+            color: #555;
+            transition: border-color 0.3s ease, color 0.3s ease, letter-spacing 0.3s ease;
+            background: transparent;
+        }
+
+        .b5:hover,
+        .b5:focus {
+            border: 1px solid #fff;
+            color: #fff;
+            letter-spacing: 4px;
+            outline: none;
+        }
+
+        .b6 {
+            background: linear-gradient(45deg, #00f2ff, #7000ff);
+            border-radius: 50px;
+            transition: background 0.3s ease, box-shadow 0.3s ease;
+            color: #fff;
+            border: none;
+        }
+
+        .b6:hover,
+        .b6:focus {
+            background: linear-gradient(45deg, #7000ff, #00f2ff);
+            box-shadow: 0 10px 20px rgba(112, 0, 255, 0.4);
+            outline: none;
+        }
+
+        .b7 {
+            border: 1px solid #fff;
+            color: #fff;
+            overflow: hidden;
+            position: relative;
+            background: transparent;
+        }
+
+        .b7::before {
+            content: 'READY?';
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #fff;
+            color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            letter-spacing: 0.1em;
+            transition: top 0.3s ease;
+            pointer-events: none;
+        }
+
+        .b7:hover::before,
+        .b7:focus::before {
+            top: 0;
+            outline: none;
+        }
+
+        .b8 {
+            background: transparent;
+            color: #0f0;
+            border: 1px solid #0f0;
+            font-family: monospace;
+            transition: filter 0.2s;
+        }
+
+        .b8:hover,
+        .b8:focus {
+            animation: flicker 0.1s infinite;
+            outline: none;
+        }
+
+        .b9 {
+            border: 1px solid #333;
+            color: #fff;
+            position: relative;
+            background: transparent;
+        }
+
+        .b9::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border: 1px solid #00f2ff;
+            opacity: 0;
+            transition: inset 0.3s ease, opacity 0.3s ease;
+            border-radius: 6px;
+            pointer-events: none;
+        }
+
+        .b9:hover::after,
+        .b9:focus::after {
+            inset: -8px;
+            opacity: 1;
+            outline: none;
+        }
+
+        .b10 {
+            background: #fff;
+            color: #000;
+            border: none;
+            transition: border-radius 0.3s ease, background 0.3s ease;
+        }
+
+        .b10:hover,
+        .b10:focus {
+            border-radius: 20px;
+            background: #00f2ff;
+            outline: none;
+        }
+
+        /* Row 11-20: Cyber Tactile */
+        .b11 {
+            border-left: 5px solid #ff0055;
+            background: #111;
+            padding-left: 30px;
+            color: #fff;
+            transition: padding-left 0.3s ease, border-color 0.3s ease;
+        }
+
+        .b11:hover,
+        .b11:focus {
+            padding-left: 40px;
+            border-left-color: #00f2ff;
+            outline: none;
+        }
+
+        .b12 {
+            color: #00f2ff;
+            text-shadow: 0 0 5px #00f2ff;
+            background: transparent;
+            border: none;
+            transition: text-shadow 0.3s ease;
+        }
+
+        .b12:hover,
+        .b12:focus {
+            text-shadow: 0 0 20px #00f2ff, 0 0 40px #00f2ff;
+            outline: none;
+        }
+
+        .b13 {
+            border: 1px solid #fff;
+            position: relative;
+            background: transparent;
+            overflow: hidden;
+        }
+
+        .b13::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            transition: width 0.3s ease;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .b13:hover::before,
+        .b13:focus::before {
+            width: 100%;
+            outline: none;
+        }
+
+        .b14 {
+            background: #000;
+            border: 1px solid #333;
+            color: #666;
+            transition: color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .b14:hover,
+        .b14:focus {
+            color: #fff;
+            border-color: #fff;
+            transform: rotate(-3deg);
+            outline: none;
+        }
+
+        .b15 {
+            border: 2px solid #00f2ff;
+            border-radius: 5px;
+            box-shadow: 5px 5px 0 #000, 5px 5px 0 2px #00f2ff;
+            background: transparent;
+            color: #00f2ff;
+            transition: box-shadow 0.15s ease, transform 0.15s ease;
+        }
+
+        .b15:active {
+            box-shadow: 0 0 0;
+            transform: translate(5px, 5px);
+            outline: none;
+        }
+
+        .b16 {
+            background: #7000ff;
+            color: #fff;
+            box-shadow: 0 0 0 0 rgba(112, 0, 255, 0.7);
+            animation: pulse 2s infinite;
+            border: none;
+        }
+
+        @keyframes pulse {
+            70% {
+                box-shadow: 0 0 0 20px rgba(112, 0, 255, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(112, 0, 255, 0);
+            }
+        }
+
+        .b17 {
+            border: 1px solid #fff;
+            background: transparent;
+            color: #fff;
+            clip-path: circle(50%);
+            transition: background 0.3s ease, color 0.3s ease, clip-path 0.3s ease;
+            overflow: hidden;
+        }
+
+        .b17:hover,
+        .b17:focus {
+            background: #fff;
+            color: #000;
+            clip-path: circle(75%);
+            outline: none;
+        }
+
+        .b18 {
+            background: transparent;
+            border: 1px solid #00f2ff;
+            position: relative;
+            color: #00f2ff;
+        }
+
+        .b18::after {
+            content: '';
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: #00f2ff;
+            top: -5px;
+            left: -5px;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .b19 {
+            background: #222;
+            color: #fff;
+            transition: background 0.3s ease, transform 0.3s ease;
+        }
+
+        .b19:hover,
+        .b19:focus {
+            background: #444;
+            transform: skewY(5deg);
+            outline: none;
+        }
+
+        .b20 {
+            border: 1px solid #ffaa00;
+            color: #ffaa00;
+            background: transparent;
+            transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .b20:hover,
+        .b20:focus {
+            background: #ffaa00;
+            color: #000;
+            box-shadow: 0 0 40px rgba(255, 170, 0, 0.5);
+            outline: none;
+        }
+
+        /* Row 21-30: Void Abstract */
+        .b21 {
+            background: #fff;
+            color: #000;
+            mix-blend-mode: screen;
+            border: none;
+        }
+
+        .b22 {
+            border-radius: 30px 0 30px 0;
+            background: #00f2ff;
+            color: #000;
+            border: none;
+        }
+
+        .b23 {
+            border: 1px solid #333;
+            color: #fff;
+            background: transparent;
+            transition: border-color 0.3s ease, color 0.3s ease;
+        }
+
+        .b23:hover,
+        .b23:focus {
+            border-color: #ff0055;
+            color: #ff0055;
+            outline: none;
+        }
+
+        .b24 {
+            background: repeating-linear-gradient(45deg, #111, #111 10px, #222 10px, #222 20px);
+            border: none;
+            color: #fff;
+        }
+
+        .b25 {
+            border: 1px solid #fff;
+            background: transparent;
+            color: #fff;
+            transition: transform 0.5s ease;
+            perspective: 600px;
+            transform-style: preserve-3d;
+        }
+
+        .b25:hover,
+        .b25:focus {
+            transform: rotateY(180deg);
+            outline: none;
+        }
+
+        .b26 {
+            background: #000;
+            border: 1px solid #00f2ff;
+            color: #00f2ff;
+            transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .b26:hover,
+        .b26:focus {
+            background: #00f2ff;
+            color: #000;
+            box-shadow: inset 0 0 20px #000;
+            outline: none;
+        }
+
+        .b27 {
+            overflow: hidden;
+            position: relative;
+            background: transparent;
+            color: #00f2ff;
+            border: none;
+            font-weight: 900;
+            letter-spacing: 0.2em;
+        }
+
+        .b27::after {
+            content: '>>>>>>>>';
+            position: absolute;
+            left: -100%;
+            top: 50%;
+            transform: translateY(-50%);
+            transition: left 0.3s ease;
+            white-space: nowrap;
+            pointer-events: none;
+        }
+
+        .b27:hover::after,
+        .b27:focus::after {
+            left: 0;
+            outline: none;
+        }
+
+        .b28 {
+            border: 1px solid #7000ff;
+            background: transparent;
+            color: #7000ff;
+            transition: background 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .b28:hover,
+        .b28:focus {
+            background: #7000ff;
+            box-shadow: 0 0 50px #7000ff;
+            outline: none;
+        }
+
+        .b29 {
+            border-radius: 10px;
+            background: #333;
+            color: #ccc;
+            border: none;
+            transition: background 0.3s ease, color 0.3s ease;
+        }
+
+        .b29:hover,
+        .b29:focus {
+            background: #00f2ff;
+            color: #000;
+            outline: none;
+        }
+
+        .b30 {
+            background: #ff0055;
+            border-radius: 0;
+            color: #fff;
+            transition: border-radius 0.4s ease, width 0.4s ease, height 0.4s ease, padding 0.4s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            min-width: 200px;
+        }
+
+        .b30:hover,
+        .b30:focus {
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            padding: 0;
+            outline: none;
+        }
+
+        /* Row 31-40: 3D Neon */
+        .b31 {
+            background: #00f2ff;
+            border: 4px solid #000;
+            box-shadow: 4px 4px 0 #00f2ff;
+            color: #000;
+            transform: skewX(-10deg);
+            transition: 0.2s;
+        }
+
+        .b31:hover {
+            transform: skewX(-10deg) translate(-2px, -2px);
+            box-shadow: 6px 6px 0 #00f2ff;
+        }
+
+        .b32 {
+            background: transparent;
+            border: 2px solid #ff0055;
+            box-shadow: 0 0 15px #ff0055;
+            perspective: 1000px;
+            transform-style: preserve-3d;
+        }
+
+        .b32:hover {
+            transform: rotateX(20deg);
+        }
+
+        .b33 {
+            background: #111;
+            border: 1px solid #00f2ff;
+            border-radius: 20px;
+            box-shadow: 0 10px 0 #006b72;
+            transition: 0.1s;
+        }
+
+        .b33:active {
+            transform: translateY(10px);
+            box-shadow: 0 0 0 #006b72;
+        }
+
+        .b34 {
+            background: linear-gradient(135deg, #7000ff, #00f2ff);
+            border: none;
+            color: #fff;
+            transform: perspective(1px) translateZ(0);
+            transition: 0.5s;
+        }
+
+        .b34:hover {
+            transform: scale(1.1) rotate(2deg);
+        }
+
+        .b35 {
+            background: #000;
+            border: 2px solid #fff;
+            color: #fff;
+            box-shadow: 5px 5px 20px rgba(255, 255, 255, 0.2);
+            border-radius: 0;
+        }
+
+        .b35:hover {
+            border-radius: 10px;
+            background: #fff;
+            color: #000;
+        }
+
+        .b36 {
+            border: 2px solid #00f2ff;
+            background: transparent;
+            color: #00f2ff;
+            overflow: visible;
+        }
+
+        .b36::before {
+            content: '';
+            position: absolute;
+            inset: -5px;
+            border: 1px solid #00f2ff;
+            opacity: 0;
+            transition: 0.3s;
+        }
+
+        .b36:hover::before {
+            inset: -15px;
+            opacity: 1;
+        }
+
+        .b37 {
+            background: #ffaa00;
+            border: 3px solid #000;
+            border-radius: 15px;
+            font-style: italic;
+            transition: 0.3s;
+        }
+
+        .b37:hover {
+            letter-spacing: 2px;
+            transform: scale(0.9);
+        }
+
+        .b38 {
+            background: transparent;
+            border: 1px solid #7000ff;
+            border-radius: 50px;
+            color: #7000ff;
+            transition: 0.5s;
+        }
+
+        .b38:hover {
+            box-shadow: 0 0 50px #7000ff, inset 0 0 20px #7000ff;
+            color: #fff;
+        }
+
+        .b39 {
+            height: 50px;
+            width: 220px;
+            background: #222;
+            border-left: 10px solid #00f2ff;
+            display: flex;
+            justify-content: flex-start;
+            padding-left: 20px;
+            color: #00f2ff;
+            transition: 0.3s;
+        }
+
+        .b39:hover {
+            border-left-width: 220px;
+            color: #000;
+        }
+
+        .b40 {
+            position: relative;
+            background: #ff0055;
+            border: none;
+            z-index: 1;
+        }
+
+        .b40::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #000;
+            z-index: -1;
+            transform: scale(0);
+            transition: 0.3s;
+        }
+
+        .b40:hover::after {
+            transform: scale(1);
+        }
+
+        /* Icons Section */
+        .icon-btn {
+            cursor: pointer;
+            transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            background: #111;
+            border: 1px solid #333;
+            height: 60px;
+            width: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .icon-btn:hover {
+            background: #00f2ff;
+            color: #000;
+            transform: translateY(-10px) rotate(10deg);
+            border-color: #00f2ff;
+            box-shadow: 0 10px 20px rgba(0, 242, 255, 0.4);
+        }
+
+        .icon-btn svg {
+            width: 30px;
+            height: 30px;
+            transition: 0.3s;
+        }
+
+        .icon-btn:active svg {
+            transform: scale(0.5);
+            opacity: 0;
+        }
+
+        .checkbox-wrap {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .cyber-check {
+            width: 24px;
+            height: 24px;
+            border: 2px solid #555;
+            position: relative;
+            transition: 0.3s;
+            overflow: hidden;
+        }
+
+        .cyber-check::after {
+            content: 'L';
+            position: absolute;
+            transform: scale(0) rotate(45deg);
+            top: -2px;
+            left: 6px;
+            font-weight: 900;
+            color: #00f2ff;
+            transition: 0.3s;
+        }
+
+        input:checked+.cyber-check {
+            border-color: #00f2ff;
+            box-shadow: 0 0 10px #00f2ff;
+        }
+
+        input:checked+.cyber-check::after {
+            transform: scale(1.5) rotate(45deg);
+        }
+
+        /* Icon Expansion Module (i1-i10) */
+        .i-base {
+            transition: 0.3s;
+            width: 32px;
+            height: 32px;
+        }
+
+        .i1:hover svg {
+            animation: glitch 0.2s infinite;
+            color: #ff0055;
+            filter: drop-shadow(2px 0 red) drop-shadow(-2px 0 blue);
+        }
+
+        @keyframes glitch {
+            0% {
+                transform: translate(1px, 1px);
+            }
+
+            25% {
+                transform: translate(-1px, -2px);
+            }
+
+            50% {
+                transform: translate(-3px, 0px);
+            }
+
+            75% {
+                transform: translate(2px, 1px);
+            }
+
+            100% {
+                transform: translate(1px, -1px);
+            }
+        }
+
+        .i2:hover svg {
+            animation: morph 0.6s ease-in-out infinite alternate;
+        }
+
+        @keyframes morph {
+            0% {
+                border-radius: 0;
+                transform: scale(1);
+            }
+
+            100% {
+                border-radius: 50%;
+                transform: scale(1.2);
+                background: #00f2ff;
+                color: #000;
+                padding: 5px;
+            }
+        }
+
+        .i3:hover {
+            position: relative;
+        }
+
+        .i3:hover::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            border: 2px solid #00f2ff;
+            border-radius: 50%;
+            animation: radar 1s linear infinite;
+        }
+
+        @keyframes radar {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+
+            100% {
+                transform: scale(2);
+                opacity: 0;
+            }
+        }
+
+        .i4:hover svg {
+            transform: rotateY(180deg);
+            transition: 0.6s;
+        }
+
+        .i5:hover svg {
+            animation: elastic 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+
+        @keyframes elastic {
+            0% {
+                transform: scale(1);
+            }
+
+            30% {
+                transform: scale(1.5, 0.8);
+            }
+
+            50% {
+                transform: scale(0.8, 1.2);
+            }
+
+            70% {
+                transform: scale(1.1, 0.9);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        .i6:hover svg {
+            animation: spinNeon 2s linear infinite;
+            filter: drop-shadow(0 0 5px #00f2ff);
+        }
+
+        @keyframes spinNeon {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .i7:hover svg {
+            transform: translateY(-15px);
+            filter: drop-shadow(0 20px 5px rgba(0, 0, 0, 0.5));
+            transition: 0.4s;
+        }
+
+        .i8 {
+            background: rgba(255, 255, 255, 0.05);
+            overflow: hidden;
+        }
+
+        .i8::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 0;
+            background: #ff0055;
+            transition: 0.6s;
+            z-index: -1;
+        }
+
+        .i8:hover::before {
+            height: 100%;
+        }
+
+        .i8:hover svg {
+            color: #fff;
+        }
+
+        .i9:hover svg {
+            animation: shakeFlash 0.3s infinite;
+        }
+
+        @keyframes shakeFlash {
+            0% {
+                transform: translateX(0);
+                filter: brightness(1);
+            }
+
+            20% {
+                transform: translateX(-5px);
+                filter: brightness(5);
+            }
+
+            40% {
+                transform: translateX(5px);
+            }
+
+            60% {
+                transform: translateX(-5px);
+            }
+
+            80% {
+                transform: translateX(5px);
+            }
+
+            100% {
+                transform: translateX(0);
+                filter: brightness(1);
+            }
+        }
+
+        .i10:hover svg {
+            animation: spiralIn 0.8s forwards;
+        }
+
+        @keyframes spiralIn {
+            0% {
+                transform: scale(1) rotate(0deg);
+                opacity: 1;
+            }
+
+            100% {
+                transform: scale(0) rotate(720deg);
+                opacity: 0;
+            }
+        }
+
+        /* Checkbox Expansion (c1+) */
+        .c-base {
+            transition: 0.4s;
+        }
+
+        .liquid-switch {
+            width: 50px;
+            height: 26px;
+            background: #222;
+            border-radius: 30px;
+            position: relative;
+            cursor: pointer;
+            border: 2px solid #444;
+        }
+
+        .liquid-switch::after {
+            content: '';
+            position: absolute;
+            width: 18px;
+            height: 18px;
+            background: #666;
+            border-radius: 50%;
+            top: 2px;
+            left: 2px;
+            transition: 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+
+        input:checked+.liquid-switch {
+            background: #00f2ff;
+            border-color: #00f2ff;
+            box-shadow: 0 0 15px rgba(0, 242, 255, 0.4);
+        }
+
+        input:checked+.liquid-switch::after {
+            left: 26px;
+            background: #000;
+        }
+
+        @keyframes flicker {
+            0% {
+                opacity: 0.1;
+            }
+
+            100% {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav
+        class="fixed top-0 left-0 w-full h-16 flex items-center justify-between px-10 glass border-b border-cyan-500/30 z-50">
+        <div class="text-3xl font-black tracking-tighter text-white" tabindex="0"
+            aria-label="ALPHA_NS_UI Logo and Brand">
+            <img src="https://image2url.com/r2/default/images/1772305406119-80e0ffb7-52e3-467e-8243-7e0feaab68bc.jpeg"
+                alt="ALPHA_NS_UI Logo" class="inline-block w-8 rounded mr-2 drop-shadow-lg" />
+            ALPHA_NS_UI<span class="text-cyan-400">bUTTON FRAMEWORK</span>
+        </div>
+        <div class="flex gap-4">
+            <div class="nav-btn" role="button" tabindex="0" aria-label="Version 30.0">VER_30.0</div>
+            <a href="mailto:nsxy09@gmail.com" class="nav-btn" aria-label="Contact Help System" tabindex="0">HELP_SYS</a>
+        </div>
+    </nav>
+
+    <nav class="fixed left-0 top-16 h-full w-32 flex flex-col items-center py-12 gap-4 glass border-r border-cyan-500/30 z-40"
+        role="navigation" aria-label="Module Navigation">
+        <a href="#sec1" class="nav-btn" tabindex="0">KINETIC</a>
+        <a href="#sec2" class="nav-btn" tabindex="0">TACTILE</a>
+        <a href="#sec3" class="nav-btn" tabindex="0">VOID</a>
+        <a href="#sec4" class="nav-btn" tabindex="0">3D_NEON</a>
+        <a href="#sec5" class="nav-btn" tabindex="0">ICONS</a>
+    </nav>
+
+    <main class="ml-32 pt-24 px-12 pb-20" role="main" aria-label="ALPHA NS UI 30 Node Archive">
+
+        <header class="h-[50vh] flex flex-col justify-center border-l-4 border-cyan-500 pl-10 mb-20 select-none"
+            aria-label="Page title and description">
+            <h1 class="text-9xl font-black leading-none uppercase">ALPHA_NS_UI<br /><span
+                    class="text-cyan-500"></span> bUTTOU</h1>
+            <p class="mt-4 text-slate-500 max-w-lg tracking-widest uppercase text-xs">Full Decryption of N Satish
+                Kumar's
+                Interaction Blueprint.</p>
+        </header>
+
+        <section id="sec1" class="mb-32" aria-labelledby="sec1-title">
+            <h2 id="sec1-title"
+                class="text-xs font-mono text-cyan-500 mb-10 tracking-[10px] uppercase font-bold select-none">
+               </h2>
+               <H1 ID="HH"> 01_KINETIC_ENERGY_MODULE</H1>
+            <div class="grid grid-cols-1 gap-6" role="list" aria-label="Kinetic Energy Module Buttons" id="grid1"></div>
+        </section>
+
+        <section id="sec2" class="mb-32" aria-labelledby="sec2-title">
+            <h2 id="sec2-title"
+                class="text-xs font-mono text-pink-500 mb-10 tracking-[10px] uppercase font-bold select-none"></h2>
+                <H1 ID = "HH">02_CYBER_TACTILE_MODULE</H1>
+            <div class="grid grid-cols-1 gap-6" role="list" aria-label="Cyber Tactile Module Buttons" id="grid2"></div>
+        </section>
+
+        <section id="sec3" class="mb-32" aria-labelledby="sec3-title">
+            <h2 id="sec3-title"
+                class="text-xs font-mono text-purple-500 mb-10 tracking-[10px] uppercase font-bold select-none"></h2>
+                <H1 ID = "HH">03_VOID_ABSTRACT_MODULE</H1>
+            <div class="grid grid-cols-1 gap-6" role="list" aria-label="Void Abstract Module Buttons" id="grid3"></div>
+        </section>
+
+        <section id="sec4" class="mb-32" aria-labelledby="sec4-title">
+            <h2 id="sec4-title"
+                class="text-xs font-mono text-yellow-500 mb-10 tracking-[10px] uppercase font-bold select-none"></h2>
+                <H1 ID = "HH">04_3D_NEON_MODULE</H1>
+            <div class="grid grid-cols-1 gap-6" role="list" aria-label="3D Neon Module Buttons" id="grid4"></div>
+        </section>
+
+        <section id="sec5" class="mb-32" aria-labelledby="sec5-title">
+            <h2 id="sec5-title"
+                class="text-xs font-mono text-blue-500 mb-10 tracking-[10px] uppercase font-bold select-none"></h2>
+                <H1 ID = "HH">05_ICONS_AND_TOGGLES</H1>
+
+            <div class="grid grid-cols-1 gap-6 mb-16" id="grid5">
+                <!-- Dynamic Icons Injected Here -->
+            </div>
+
+            <h3 class="text-xs font-mono text-cyan-500/50 mb-6 tracking-widest uppercase">// SYSTEM_TOGGLES</h3>
+            <div class="grid grid-cols-1 gap-6" id="grid-toggles">
+                <!-- Dynamic Checkboxes Injected Here -->
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="ml-32 py-10 border-t border-white/5 text-center opacity-30 text-[9px] tracking-[10px] select-none"
+        aria-label="Page Footer">
+        © 2026 ALPHA_NS_UI | 30_CORE_NODES_ACTIVE_PLUS_EXTENSIONS
+    </footer>
+
+    <script>
+        const btnLabels = [
+            "Shimmer_Sweep", "Neon_Glow", "3D_Press", "Poly_Blade", "Dashed_Line",
+            "Liquid_Grad", "Slide_Up", "Hacker_Flicker", "Target_Lock", "Rounded_Flex",
+            "Left_Indent", "Outer_Glow", "Partial_Fill", "Tilt_Shift", "Retro_Shadow",
+            "Radar_Pulse", "Circle_Clip", "Node_Corner", "Skew_Shift", "Warm_Glow",
+            "Screen_Mode", "Modern_Edge", "Critical_Err", "Zebra_Stripe", "Y_Axis_Flip",
+            "Invert_Inset", "Arrow_Flow", "Shadow_Void", "Slate_Fill", "Morph_Circle",
+            "Skew_Box", "Perspective_X", "Bounce_Click", "Glass_Scale", "Sharp_Curve",
+            "Pulse_Border", "Zoom_It", "Void_Glow", "Split_Fill", "Shadow_Hide"
+        ];
+
+        function getCssForRule(selector) {
+            let cssText = "";
+            const styleSheet = document.getElementById('master-styles').sheet;
+            const rules = styleSheet.cssRules || styleSheet.rules;
+            for (let i = 0; i < rules.length; i++) {
+                const rule = rules[i];
+                if (rule.selectorText && (rule.selectorText === selector || rule.selectorText.startsWith(selector + ":") || rule.selectorText.startsWith(selector + " "))) {
+                    cssText += rule.cssText + "\n";
+                }
+            }
+            return cssText || "/* CSS Rule Not Found */";
+        }
+
+        function createFluxBox(id, label, gridId) {
+            const container = document.getElementById(gridId);
+            const btnClass = "b" + id;
+            const fullSelector = "." + btnClass;
+            const cssSnippet = getCssForRule(fullSelector);
+
+            // Repel logic applied to 3D section (31-40)
+            const repelClass = (id > 30) ? "repel-target" : "";
+
+            const html = '<div class="flex gap-4 h-48 flux-box" role="listitem" tabindex="0" aria-label="Button ' + label + '">' +
+                '<div class="w-1/3 neon-border bg-slate-900/40 p-6 flex flex-col justify-between select-none font-mono text-[10px] text-slate-400" style="position:relative;">' +
+                '<div>NODE_ID_' + id + '</div>' +
+                '<pre id="code-block-' + id + '" class="whitespace-pre-wrap overflow-y-auto max-h-[6rem] mt-2">' + cssSnippet + '</pre>' +
+                '<button aria-label="Copy code for button ' + label + '" class="copy-btn mt-2 py-1 px-3 text-[10px] border border-cyan-500 rounded hover:bg-cyan-500 hover:text-black transition-colors" onclick="copyCode(' + id + ')" type="button">Copy</button>' +
+                '</div>' +
+                '<div class="flex-1 neon-border flex items-center justify-center bg-black/20">' +
+                '<button class="btn-base ' + btnClass + ' ' + repelClass + '" aria-label="Button ' + label + '">' + label + '</button>' +
+                '</div>' +
+                '</div>';
+
+            container.insertAdjacentHTML('beforeend', html);
+        }
+
+        function copyCode(id) {
+            const codeBlock = document.getElementById("code-block-" + id);
+            if (!codeBlock) return;
+            const textToCopy = codeBlock.textContent;
+
+            navigator.clipboard.writeText(textToCopy).then(function () {
+                const btn = document.querySelector('[onclick="copyCode(' + id + ')"]');
+                const original = btn.textContent;
+                btn.textContent = "COPIED!";
+                setTimeout(function () { btn.textContent = original; }, 1500);
+            }, function () {
+                alert('Failed to copy text.');
+            });
+        }
+
+        // Repulsion Logic (Magnetic avoidance)
+        document.addEventListener('mousemove', function (e) {
+            const targets = document.querySelectorAll('.repel-target');
+            targets.forEach(function (target) {
+                const rect = target.getBoundingClientRect();
+                const centerX = rect.left + rect.width / 2;
+                const centerY = rect.top + rect.height / 2;
+                const distanceX = e.clientX - centerX;
+                const distanceY = e.clientY - centerY;
+                const distance = Math.sqrt(distanceX * distanceX + distanceY * distanceY);
+
+                if (distance < 100) {
+                    const angle = Math.atan2(distanceY, distanceX);
+                    const force = (100 - distance) / 2;
+                    const moveX = Math.cos(angle) * -force;
+                    const moveY = Math.sin(angle) * -force;
+                    target.style.transform = 'translate(' + moveX + 'px, ' + moveY + 'px)';
+                } else {
+                    target.style.transform = '';
+                }
+            });
+        });
+
+        const iconData = [
+            { label: "Glitch_Node", svg: '<svg fill="currentColor" viewBox="0 0 24 24"><path d="M13 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V9l-7-7zM6 4h6v5h5v11H6V4z"/></svg>' },
+            { label: "Morph_Core", svg: '<svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6z"/></svg>' },
+            { label: "Radar_Pulse", svg: '<svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 8c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm8.94 3A8.994 8.994 0 0013 3.06V1h-2v2.06A8.994 8.994 0 003.06 11H1v2h2.06A8.994 8.994 0 0011 20.94V23h2v-2.06A8.994 8.994 0 0020.94 13H23v-2h-2.06zM12 19c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>' },
+            { label: "3D_Rotate", svg: '<svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L4.5 20.29l.71.71L12 18l6.79 3 .71-.71L12 2z"/></svg>' },
+            { label: "Elastic_Jump", svg: '<svg fill="currentColor" viewBox="0 0 24 24"><path d="M19 13H5v-2h14v2z"/></svg>' },
+            { label: "Neon_Spinner", svg: '<svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46A7.93 7.93 0 0020 12c0-4.42-3.58-8-8-8zm-7.3 3.54L3.24 6.08A7.933 7.933 0 004 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8z"/></svg>' },
+            { label: "Hover_Float", svg: '<svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L1 21h22L12 2zm0 3.45L18.89 19H5.11L12 5.45z"/></svg>' },
+            { label: "Liquid_Rise", svg: '<svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 21c-4.41 0-8-3.59-8-8 0-4.42 8-13 8-13s8 8.58 8 13c0 4.41-3.59 8-8 8z"/></svg>' },
+            { label: "Glitch_Shake", svg: '<svg fill="currentColor" viewBox="0 0 24 24"><path d="M21 16.5c0 .38-.21.71-.53.88l-7.97 4.43c-.31.17-.69.17-1 0L3.53 17.38c-.32-.17-.53-.5-.53-.88V7.5c0-.38.21-.71.53-.88l7.97-4.43c.31-.17.69-.17 1 0l7.97 4.43c.32.17.53.5.53.88v9z"/></svg>' },
+            { label: "Spiral_Void", svg: '<svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>' }
+        ];
+
+        function createIconBox(id, item) {
+            const container = document.getElementById("grid5");
+            const iClass = "i" + id;
+            const fullSelector = "." + iClass;
+            const cssSnippet = getCssForRule(fullSelector);
+
+            const html = '<div class="flex gap-4 h-48 flux-box" role="listitem" tabindex="0" aria-label="Icon ' + item.label + '">' +
+                '<div class="w-1/3 neon-border bg-slate-900/40 p-6 flex flex-col justify-between select-none font-mono text-[10px] text-slate-400" style="position:relative;">' +
+                '<div>ICON_ID_' + id + '</div>' +
+                '<pre id="icon-code-' + id + '" class="whitespace-pre-wrap overflow-y-auto max-h-[6rem] mt-2">' +
+                '/* CSS */\n' + cssSnippet + '\n/* SVG */\n' + item.svg.replace(/</g, "&lt;").replace(/>/g, "&gt;") + '</pre>' +
+                '<button aria-label="Copy code for icon ' + item.label + '" class="copy-btn mt-2 py-1 px-3 text-[10px] border border-cyan-500 rounded hover:bg-cyan-500 hover:text-black transition-colors" onclick="copyIconCode(' + id + ')" type="button">Copy</button>' +
+                '</div>' +
+                '<div class="flex-1 neon-border flex items-center justify-center bg-black/20">' +
+                '<div class="icon-btn ' + iClass + '" aria-label="Icon ' + item.label + '">' + item.svg + '</div>' +
+                '</div>' +
+                '</div>';
+
+            container.insertAdjacentHTML('beforeend', html);
+        }
+
+        function copyIconCode(id) {
+            const codeBlock = document.getElementById("icon-code-" + id);
+            if (!codeBlock) return;
+            const textToCopy = codeBlock.textContent;
+
+            navigator.clipboard.writeText(textToCopy).then(function () {
+                const btn = document.querySelector('[onclick="copyIconCode(' + id + ')"]');
+                const original = btn.textContent;
+                btn.textContent = "COPIED!";
+                setTimeout(function () { btn.textContent = original; }, 1500);
+            }, function () {
+                alert('Failed to copy text.');
+            });
+        }
+
+        const checkboxData = [
+            { label: "Liquid_Switch", html: '<label class="checkbox-wrap"><input type="checkbox" checked><div class="liquid-switch"></div></label>', selector: ".liquid-switch" }
+        ];
+
+        function createCheckboxBox(id, item) {
+            const container = document.getElementById("grid-toggles");
+            const cssSnippet = getCssForRule(item.selector);
+
+            const html = '<div class="flex gap-4 h-48 flux-box" role="listitem" tabindex="0" aria-label="Toggle ' + item.label + '">' +
+                '<div class="w-1/3 neon-border bg-slate-900/40 p-6 flex flex-col justify-between select-none font-mono text-[10px] text-slate-400" style="position:relative;">' +
+                '<div>TOGGLE_ID_' + id + '</div>' +
+                '<pre id="toggle-code-' + id + '" class="whitespace-pre-wrap overflow-y-auto max-h-[6rem] mt-2">' +
+                '/* CSS */\n' + cssSnippet + '\n/* HTML */\n' + item.html.replace(/</g, "&lt;").replace(/>/g, "&gt;") + '</pre>' +
+                '<button aria-label="Copy code for toggle ' + item.label + '" class="copy-btn mt-2 py-1 px-3 text-[10px] border border-cyan-500 rounded hover:bg-cyan-500 hover:text-black transition-colors" onclick="copyToggleCode(' + id + ')" type="button">Copy</button>' +
+                '</div>' +
+                '<div class="flex-1 neon-border flex items-center justify-center bg-black/20">' +
+                item.html +
+                '</div>' +
+                '</div>';
+
+            container.insertAdjacentHTML('beforeend', html);
+        }
+
+        function copyToggleCode(id) {
+            const codeBlock = document.getElementById("toggle-code-" + id);
+            if (!codeBlock) return;
+            const textToCopy = codeBlock.textContent;
+            navigator.clipboard.writeText(textToCopy).then(function () {
+                const btn = document.querySelector('[onclick="copyToggleCode(' + id + ')"]');
+                const original = btn.textContent;
+                btn.textContent = "COPIED!";
+                setTimeout(function () { btn.textContent = original; }, 1500);
+            });
+        }
+
+        // Generate 40 Buttons
+        for (let i = 1; i <= 40; i++) {
+            let targetGrid = "grid1";
+            if (i > 10) targetGrid = "grid2";
+            if (i > 20) targetGrid = "grid3";
+            if (i > 30) targetGrid = "grid4";
+            createFluxBox(i, btnLabels[i - 1], targetGrid);
+        }
+
+        // Generate 10 Icons
+        iconData.forEach((item, index) => {
+            createIconBox(index + 1, item);
+        });
+
+        // Generate Checkboxes
+        checkboxData.forEach((item, index) => {
+            createCheckboxBox(index + 1, item);
+        });
+    </script>
+</body>
+
+</html>
